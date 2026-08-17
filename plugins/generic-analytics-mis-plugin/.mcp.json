@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mis-mcp-runtime": {
+      "type": "http",
+      "url": "https://gimmick-swell-hull.ngrok-free.dev/mcp/3015be40a7f9/vnoas7EC9vnm2-ZEiHhQY6kuPbyvSViicSz-7NJmCCg",
+      "headers": {}
+    }
+  }
+}
